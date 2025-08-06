@@ -1,0 +1,352 @@
+[
+  {
+    "time": "2025-08-06T03:10:02.780Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T03:10:23.279Z",
+    "type": "LOG",
+    "message": "Bugfixing at develop branch HITAP project"
+  },
+  {
+    "time": "2025-08-06T03:16:13.155Z",
+    "type": "LOG",
+    "message": "Hi again"
+  },
+  {
+    "time": "2025-08-06T03:16:27.825Z",
+    "type": "WARN",
+    "message": "Unknown command: export"
+  },
+  {
+    "time": "2025-08-06T03:16:33.304Z",
+    "type": "WARN",
+    "message": "Unknown command: export"
+  },
+  {
+    "time": "2025-08-06T03:16:37.724Z",
+    "type": "LOG",
+    "message": "cons export"
+  },
+  {
+    "time": "2025-08-06T03:16:48.964Z",
+    "type": "WARN",
+    "message": "Unknown command: help"
+  },
+  {
+    "time": "2025-08-06T03:17:15.324Z",
+    "type": "INFO",
+    "message": "Remove previous log successfully"
+  },
+  {
+    "time": "2025-08-06T03:56:47.154Z",
+    "type": "INFO",
+    "message": "Exit program"
+  },
+  {
+    "time": "2025-08-06T05:51:38.228Z",
+    "type": "LOG",
+    "message": "Just ate the lunch."
+  },
+  {
+    "time": "2025-08-06T05:51:58.017Z",
+    "type": "LOG",
+    "message": "Gonna do the something before 1:00 AM"
+  },
+  {
+    "time": "2025-08-06T05:56:04.103Z",
+    "type": "LOG",
+    "message": "Implemented the ClearInputLine()"
+  },
+  {
+    "time": "2025-08-06T05:56:12.133Z",
+    "type": "LOG",
+    "message": "Restart for test."
+  },
+  {
+    "time": "2025-08-06T05:56:17.283Z",
+    "type": "INFO",
+    "message": "Exit program"
+  },
+  {
+    "time": "2025-08-06T05:56:27.654Z",
+    "type": "LOG",
+    "message": "test typing"
+  },
+  {
+    "time": "2025-08-06T05:56:36.035Z",
+    "type": "LOG",
+    "message": "I not work"
+  },
+  {
+    "time": "2025-08-06T06:01:00.391Z",
+    "type": "INFO",
+    "message": "Exit program"
+  },
+  {
+    "time": "2025-08-06T06:01:09.380Z",
+    "type": "LOG",
+    "message": "d"
+  },
+  {
+    "time": "2025-08-06T06:01:09.469Z",
+    "type": "LOG",
+    "message": "f"
+  },
+  {
+    "time": "2025-08-06T06:01:10.809Z",
+    "type": "LOG",
+    "message": "k"
+  },
+  {
+    "time": "2025-08-06T06:01:11.219Z",
+    "type": "LOG",
+    "message": "i"
+  },
+  {
+    "time": "2025-08-06T06:01:54.699Z",
+    "type": "LOG",
+    "message": "d"
+  },
+  {
+    "time": "2025-08-06T06:01:54.783Z",
+    "type": "LOG",
+    "message": "f"
+  },
+  {
+    "time": "2025-08-06T06:01:55.859Z",
+    "type": "LOG",
+    "message": "\u0003"
+  },
+  {
+    "time": "2025-08-06T06:01:59.509Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T06:02:00.779Z",
+    "type": "LOG",
+    "message": "test"
+  },
+  {
+    "time": "2025-08-06T06:04:19.508Z",
+    "type": "LOG",
+    "message": "test"
+  },
+  {
+    "time": "2025-08-06T06:04:21.547Z",
+    "type": "LOG",
+    "message": "agiain"
+  },
+  {
+    "time": "2025-08-06T06:04:23.538Z",
+    "type": "LOG",
+    "message": "not work"
+  },
+  {
+    "time": "2025-08-06T06:06:08.406Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T06:06:09.786Z",
+    "type": "LOG",
+    "message": "test"
+  },
+  {
+    "time": "2025-08-06T06:06:58.365Z",
+    "type": "LOG",
+    "message": "agian"
+  },
+  {
+    "time": "2025-08-06T06:06:59.885Z",
+    "type": "LOG",
+    "message": "test"
+  },
+  {
+    "time": "2025-08-06T06:07:45.246Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T06:07:46.735Z",
+    "type": "LOG",
+    "message": "hello"
+  },
+  {
+    "time": "2025-08-06T06:12:02.032Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T06:12:03.642Z",
+    "type": "LOG",
+    "message": "hello"
+  },
+  {
+    "time": "2025-08-06T06:13:02.642Z",
+    "type": "LOG",
+    "message": "it's not work"
+  },
+  {
+    "time": "2025-08-06T06:13:05.501Z",
+    "type": "LOG",
+    "message": "not work"
+  },
+  {
+    "time": "2025-08-06T06:13:13.261Z",
+    "type": "LOG",
+    "message": "why it not remove that shit"
+  },
+  {
+    "time": "2025-08-06T06:21:47.334Z",
+    "type": "LOG",
+    "message": "dasdasdasd"
+  },
+  {
+    "time": "2025-08-06T06:21:50.444Z",
+    "type": "LOG",
+    "message": "asdfsadf"
+  },
+  {
+    "time": "2025-08-06T06:21:53.254Z",
+    "type": "LOG",
+    "message": "f"
+  },
+  {
+    "time": "2025-08-06T06:21:57.374Z",
+    "type": "LOG",
+    "message": "asdfsad"
+  },
+  {
+    "time": "2025-08-06T06:23:33.454Z",
+    "type": "LOG",
+    "message": "Hi"
+  },
+  {
+    "time": "2025-08-06T06:23:36.782Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T06:23:39.073Z",
+    "type": "LOG",
+    "message": "again"
+  },
+  {
+    "time": "2025-08-06T06:25:27.702Z",
+    "type": "LOG",
+    "message": "sdf"
+  },
+  {
+    "time": "2025-08-06T06:25:28.041Z",
+    "type": "LOG",
+    "message": "sdf"
+  },
+  {
+    "time": "2025-08-06T06:26:10.272Z",
+    "type": "LOG",
+    "message": "asdf"
+  },
+  {
+    "time": "2025-08-06T06:26:11.040Z",
+    "type": "LOG",
+    "message": "asdf"
+  },
+  {
+    "time": "2025-08-06T06:26:13.000Z",
+    "type": "LOG",
+    "message": "dfegtdgdsg"
+  },
+  {
+    "time": "2025-08-06T06:26:58.991Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T06:27:00.690Z",
+    "type": "LOG",
+    "message": "remove"
+  },
+  {
+    "time": "2025-08-06T06:27:05.901Z",
+    "type": "LOG",
+    "message": "remove"
+  },
+  {
+    "time": "2025-08-06T06:27:07.480Z",
+    "type": "LOG",
+    "message": "sdf"
+  },
+  {
+    "time": "2025-08-06T06:27:34.851Z",
+    "type": "LOG",
+    "message": "Hi"
+  },
+  {
+    "time": "2025-08-06T06:27:36.379Z",
+    "type": "LOG",
+    "message": "hello"
+  },
+  {
+    "time": "2025-08-06T06:28:19.689Z",
+    "type": "LOG",
+    "message": "sdfsdf"
+  },
+  {
+    "time": "2025-08-06T06:28:21.499Z",
+    "type": "LOG",
+    "message": "hi"
+  },
+  {
+    "time": "2025-08-06T06:28:50.973Z",
+    "type": "LOG",
+    "message": "npmsdfsd"
+  },
+  {
+    "time": "2025-08-06T06:28:51.819Z",
+    "type": "LOG",
+    "message": "sdfsdf"
+  },
+  {
+    "time": "2025-08-06T06:31:02.128Z",
+    "type": "LOG",
+    "message": "sdfsdf"
+  },
+  {
+    "time": "2025-08-06T06:31:03.597Z",
+    "type": "LOG",
+    "message": "sdfsdfafsdfasdf"
+  },
+  {
+    "time": "2025-08-06T06:31:07.948Z",
+    "type": "LOG",
+    "message": "fffffff"
+  },
+  {
+    "time": "2025-08-06T06:47:28.716Z",
+    "type": "LOG",
+    "message": "dfsdfsdf"
+  },
+  {
+    "time": "2025-08-06T06:47:29.945Z",
+    "type": "LOG",
+    "message": "dsfsdf"
+  },
+  {
+    "time": "2025-08-06T06:47:32.906Z",
+    "type": "LOG",
+    "message": "Good"
+  },
+  {
+    "time": "2025-08-06T06:47:46.036Z",
+    "type": "LOG",
+    "message": "so far, so good la"
+  },
+  {
+    "time": "2025-08-06T06:48:00.956Z",
+    "type": "WARN",
+    "message": "Unknown command: export"
+  }
+]
